@@ -1,0 +1,120 @@
+/* Reset & base */
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+:root {
+  --bg: #0b0c0f;
+  --bg-elev: #12141a;
+  --text: #e6e8f0;
+  --muted: #a0a8c0;
+  --border: #2a2f3a;
+  --accent: #7c5cff;
+  --accent-2: #55d6be;
+  --shadow: 0 10px 30px rgba(0,0,0,0.35);
+}
+:root[data-theme="light"] {
+  --bg: #ffffff;
+  --bg-elev: #f7f8fb;
+  --text: #0b1220;
+  --muted: #5a6478;
+  --border: #e5e8f0;
+  --accent: #5b42f3;
+  --accent-2: #10b981;
+  --shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  color: var(--text);
+  background: radial-gradient(1200px 800px at 10% -10%, rgba(124,92,255,0.15), transparent 60%),
+              radial-gradient(1200px 800px at 110% 10%, rgba(85,214,190,0.12), transparent 60%),
+              var(--bg);
+  line-height: 1.6;
+}
+
+/* Header */
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 20px; backdrop-filter: saturate(150%) blur(8px);
+  background: color-mix(in oklab, var(--bg) 88%, transparent);
+  border-bottom: 1px solid var(--border);
+}
+.logo { font-weight: 700; text-decoration: none; font-size: 20px; color: var(--text); }
+.site-nav { display: flex; align-items: center; gap: 12px; }
+.nav-toggle { display: none; }
+.nav-menu { display: flex; gap: 16px; align-items: center; list-style: none; margin: 0; padding: 0; }
+.nav-menu a { color: var(--text); text-decoration: none; padding: 6px 8px; border-radius: 8px; }
+.nav-menu a:hover { background: var(--bg-elev); }
+.theme-toggle { background: transparent; border: 1px solid var(--border); color: var(--text); padding: 6px 8px; border-radius: 8px; cursor: pointer; }
+
+/* Hero */
+.hero {
+  display: grid; grid-template-columns: 1.3fr 1fr; gap: 24px; align-items: center;
+  padding: 56px 20px 24px; max-width: 1100px; margin: 0 auto;
+}
+.hero-content h1 { font-size: clamp(32px, 4vw, 48px); line-height: 1.2; margin: 0 0 12px; }
+.accent { color: var(--accent); }
+.subtitle { color: var(--muted); margin: 0 0 20px; }
+.cta { display: flex; gap: 12px; }
+.avatar { height: 140px; width: 140px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 36px; background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: white; box-shadow: var(--shadow); justify-self: end; }
+
+/* Sections */
+.section { padding: 40px 20px; max-width: 1100px; margin: 0 auto; }
+.section h2 { font-size: 28px; margin: 0 0 16px; }
+.muted { color: var(--muted); font-size: 14px; }
+
+/* Timeline */
+.timeline { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--border); }
+.timeline li { position: relative; padding: 0 0 18px 18px; }
+.timeline-marker { position: absolute; left: -7px; top: 2px; height: 10px; width: 10px; background: var(--accent); border-radius: 50%; }
+.timeline-content h3 { margin: 0 0 6px; font-size: 18px; }
+
+/* Projects */
+.projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.card { background: var(--bg-elev); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column; }
+.card img { width: 100%; height: 160px; object-fit: cover; }
+.card-body { padding: 14px; display: flex; gap: 8px; flex-direction: column; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tags span { background: color-mix(in oklab, var(--accent) 18%, transparent); color: var(--text); border: 1px solid var(--border); padding: 2px 8px; border-radius: 999px; font-size: 12px; }
+.card-actions { display: flex; gap: 8px; margin-top: 6px; }
+
+/* Skills */
+.skill-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; }
+.skill-list li { background: var(--bg-elev); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; }
+
+/* Contact */
+.contact-form { display: grid; gap: 12px; background: var(--bg-elev); border: 1px solid var(--border); border-radius: 14px; padding: 16px; }
+.contact-form .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.contact-form label { display: grid; gap: 6px; font-weight: 500; }
+.contact-form input, .contact-form textarea {
+  background: transparent; border: 1px solid var(--border); border-radius: 10px; color: var(--text);
+  padding: 10px 12px; font: inherit;
+}
+.form-actions { display: flex; justify-content: flex-end; }
+
+/* Buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 10px 14px; border-radius: 10px; border: 1px solid var(--border); color: var(--text); text-decoration: none; background: transparent; cursor: pointer; }
+.btn.primary { background: var(--accent); color: white; border: none; }
+.btn.small { padding: 6px 10px; font-size: 12px; }
+.btn:hover { filter: brightness(1.02); }
+
+/* Footer */
+.site-footer { display: flex; align-items: center; justify-content: space-between; padding: 24px 20px; border-top: 1px solid var(--border); max-width: 1100px; margin: 24px auto; }
+.back-to-top { text-decoration: none; color: var(--text); }
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr; text-align: center; }
+  .avatar { justify-self: center; }
+  .projects-grid { grid-template-columns: repeat(2, 1fr); }
+  .skill-list { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .nav-toggle { display: inline-flex; background: transparent; border: 1px solid var(--border); color: var(--text); padding: 6px 8px; border-radius: 8px; cursor: pointer; }
+  .nav-menu { position: absolute; right: 12px; top: 56px; background: var(--bg-elev); border: 1px solid var(--border); border-radius: 12px; padding: 8px; display: none; flex-direction: column; min-width: 200px; box-shadow: var(--shadow); }
+  .nav-menu.show { display: flex; }
+  .projects-grid { grid-template-columns: 1fr; }
+  .skill-list { grid-template-columns: 1fr; }
+  .contact-form .grid { grid-template-columns: 1fr; }
+}

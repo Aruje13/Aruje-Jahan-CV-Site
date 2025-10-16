@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="auto">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Portfolio</title>
+    <meta name="description" content="Career portfolio showcasing projects, experience, and contact information." />
+    <meta name="color-scheme" content="light dark" />
+
+    <!-- Open Graph / SEO -->
+    <meta property="og:title" content="My Portfolio" />
+    <meta property="og:description" content="Career portfolio showcasing projects and experience." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="" />
+    <meta property="og:image" content="/portfolio/assets/images/og-image.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <link rel="icon" href="/portfolio/assets/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/portfolio/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="#home" class="logo" aria-label="Go to home">👋</a>
+      <nav class="site-nav" aria-label="Primary">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">☰</button>
+        <ul id="nav-menu" class="nav-menu">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">🌓</button></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="home" class="site-main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <h1 id="hero-title">Hi, I'm <span class="accent">Your Name</span></h1>
+          <p class="subtitle">Software Engineer • Building reliable, user‑centric products</p>
+          <div class="cta">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn" href="#contact">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-media" aria-hidden="true">
+          <div class="avatar">YN</div>
+        </div>
+      </section>
+
+      <section id="about" class="section" aria-labelledby="about-title">
+        <h2 id="about-title">About</h2>
+        <p>
+          I’m a software engineer specializing in building performant web applications and delightful user experiences.
+          I focus on accessibility, reliability, and clear communication.
+        </p>
+      </section>
+
+      <section id="experience" class="section" aria-labelledby="experience-title">
+        <h2 id="experience-title">Experience</h2>
+        <ul class="timeline">
+          <li>
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <h3>Senior Software Engineer — Company A</h3>
+              <span class="muted">2022 — Present</span>
+              <p>
+                Lead development of a scalable design system and migrated core flows to a modern stack.
+              </p>
+            </div>
+          </li>
+          <li>
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <h3>Software Engineer — Company B</h3>
+              <span class="muted">2019 — 2022</span>
+              <p>
+                Built high‑impact features across frontend and backend; improved performance and reliability.
+              </p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="projects" class="section" aria-labelledby="projects-title">
+        <h2 id="projects-title">Projects</h2>
+        <div class="projects-grid">
+          <article class="card">
+            <img src="assets/images/project-1.jpg" alt="Project 1 screenshot" loading="lazy" />
+            <div class="card-body">
+              <h3>Project One</h3>
+              <p>Brief description of the project’s purpose and impact.</p>
+              <div class="tags"><span>TypeScript</span><span>React</span><span>Node</span></div>
+              <div class="card-actions">
+                <a class="btn small" href="#" target="_blank" rel="noopener">Live</a>
+                <a class="btn small" href="#" target="_blank" rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/images/project-2.jpg" alt="Project 2 screenshot" loading="lazy" />
+            <div class="card-body">
+              <h3>Project Two</h3>
+              <p>Short summary highlighting your unique contribution and results.</p>
+              <div class="tags"><span>Python</span><span>FastAPI</span><span>AWS</span></div>
+              <div class="card-actions">
+                <a class="btn small" href="#" target="_blank" rel="noopener">Live</a>
+                <a class="btn small" href="#" target="_blank" rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/images/project-3.jpg" alt="Project 3 screenshot" loading="lazy" />
+            <div class="card-body">
+              <h3>Project Three</h3>
+              <p>One‑liner on the problem solved and value delivered.</p>
+              <div class="tags"><span>Go</span><span>gRPC</span><span>Postgres</span></div>
+              <div class="card-actions">
+                <a class="btn small" href="#" target="_blank" rel="noopener">Live</a>
+                <a class="btn small" href="#" target="_blank" rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="section" aria-labelledby="skills-title">
+        <h2 id="skills-title">Skills</h2>
+        <ul class="skill-list">
+          <li>JavaScript / TypeScript</li>
+          <li>React / Next.js</li>
+          <li>Node / Express</li>
+          <li>Python / FastAPI</li>
+          <li>Databases (Postgres, MongoDB)</li>
+          <li>Cloud (AWS, GCP)</li>
+        </ul>
+      </section>
+
+      <section id="contact" class="section" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <form class="contact-form" name="contact" netlify>
+          <div class="grid">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" placeholder="you@example.com" required />
+            </label>
+          </div>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="5" placeholder="How can I help?" required></textarea>
+          </label>
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Send</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Your Name</p>
+      <a href="#home" class="back-to-top" aria-label="Back to top">↑</a>
+    </footer>
+
+    <script src="/portfolio/script.js" defer></script>
+  </body>
+</html>
